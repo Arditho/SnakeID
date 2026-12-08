@@ -1,0 +1,72 @@
+{
+  "naja_sputatrix": {
+    "bentuk_tubuh": ["sedang", "panjang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["polos", "bercorak"],
+    "warna_dominan": ["cokelat", "hitam", "abu-abu"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "bungarus_fasciatus": {
+    "bentuk_tubuh": ["sedang", "panjang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["belang"],
+    "warna_dominan": ["hitam", "kuning"],
+    "bentuk_ekor": ["pendek"]
+  },
+  "bungarus_candidus": {
+    "bentuk_tubuh": ["sedang", "panjang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["belang"],
+    "warna_dominan": ["hitam", "putih"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "trimeresurus_insularis": {
+    "bentuk_tubuh": ["sedang"],
+    "bentuk_kepala": ["segitiga"],
+    "pola_tubuh": ["polos"],
+    "warna_dominan": ["hijau"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "malayopython_reticulatus": {
+    "bentuk_tubuh": ["besar", "panjang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["bercorak"],
+    "warna_dominan": ["cokelat", "kuning"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "ptyas_korros": {
+    "bentuk_tubuh": ["ramping", "panjang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["polos", "bercorak"],
+    "warna_dominan": ["cokelat", "abu-abu"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "dendrelaphis_pictus": {
+    "bentuk_tubuh": ["ramping", "panjang"],
+    "bentuk_kepala": ["memanjang"],
+    "pola_tubuh": ["bergaris"],
+    "warna_dominan": ["cokelat", "hijau"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "ahaetulla_prasina": {
+    "bentuk_tubuh": ["ramping", "panjang"],
+    "bentuk_kepala": ["memanjang"],
+    "pola_tubuh": ["polos"],
+    "warna_dominan": ["hijau"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "lycodon_capucinus": {
+    "bentuk_tubuh": ["ramping", "sedang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["bercorak"],
+    "warna_dominan": ["cokelat", "hitam", "putih"],
+    "bentuk_ekor": ["meruncing"]
+  },
+  "rhabdophis_subminiatus": {
+    "bentuk_tubuh": ["sedang"],
+    "bentuk_kepala": ["oval"],
+    "pola_tubuh": ["polos", "bercorak"],
+    "warna_dominan": ["hijau", "cokelat", "merah"],
+    "bentuk_ekor": ["meruncing"]
+  }
+}
